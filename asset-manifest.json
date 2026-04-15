@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/midai/static/css/main.f855e6bc.css",
+    "main.js": "/midai/static/js/main.01e558fa.js",
+    "static/js/453.b2d15245.chunk.js": "/midai/static/js/453.b2d15245.chunk.js",
+    "index.html": "/midai/index.html",
+    "main.f855e6bc.css.map": "/midai/static/css/main.f855e6bc.css.map",
+    "main.01e558fa.js.map": "/midai/static/js/main.01e558fa.js.map",
+    "453.b2d15245.chunk.js.map": "/midai/static/js/453.b2d15245.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.01e558fa.js"
+  ]
+}
